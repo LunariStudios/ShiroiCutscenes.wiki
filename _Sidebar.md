@@ -1,0 +1,5 @@
+# [First Steps](https://github.com/DDevilISL/ShiroiCutscenes/wiki)  
+[Creating your first cutscene and tokens!](https://github.com/DDevilISL/ShiroiCutscenes/wiki/Creating-your-first-cutscene-and-tokens!)  
+[Referencing Scene Objects](https://github.com/DDevilISL/ShiroiCutscenes/wiki/Referencing-Scene-Objects)  
+[Referencing Objects created at Runtime](https://github.com/DDevilISL/ShiroiCutscenes/wiki/Referencing-Objects-created-at-Runtime)  
+[Referencing Futures AND Exposed references at the same time](https://github.com/DDevilISL/ShiroiCutscenes/wiki/Referencing-Futures-AND-Exposed-references-at-the-same-time)
