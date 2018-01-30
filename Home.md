@@ -8,7 +8,7 @@ ShiroiCutscenes was created with being a simple and easy to use solution to crea
 
 ShiroiCutscenes is meant to be a simple, straightforward solution. I love the new Timeline™ and Playables feature, but sometimes they feel a bit overkill and hard to manage, with this framework, we try to make things simpler and not so complex.
 
-I like to see it as [FMod](https://www.fmod.com/) vs [Wwise](https://www.audiokinetic.com/products/wwise/), although Wwise may be more powerful in a sense, it requires a lot more work and knowledge to use it, whereas if you used FMod, you'd be able to produce the same amount of work without actually putting so much work.  
+I like to see it as [FMod](https://www.fmod.com/) vs [Wwise](https://www.audiokinetic.com/products/wwise/), although Wwise may be more powerful in a sense, it requires a lot more work and knowledge to use it, whereas if you used FMod, you'd be able to produce the same amount of work without actually putting so much effort.  
 
 Now into what matters!
 
