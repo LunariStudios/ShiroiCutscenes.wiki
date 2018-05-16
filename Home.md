@@ -17,7 +17,7 @@ The main concept of this framework are **Tokens**
  
 Tokens are small actions that can be performed inside a cutscene. A Cutscene is merely a list of tokens that are executed consecutively.  
 
-Every Token must implement [IToken](https://github.com/DDevilISL/ShiroiCutscenes/blob/master/Assets/Shiroi/Cutscenes/Tokens/IToken.cs), and by consequence, the method  
+Every Token must extend [Token](https://github.com/DDevilISL/ShiroiCutscenes/blob/master/Assets/Shiroi/Cutscenes/Tokens/Token.cs), and by consequence, the method  
 ```csharp
 IEnumerator Execute(CutscenePlayer player);
 ```  
@@ -40,11 +40,11 @@ using UnityEngine;
 
 namespace Shiroi.Cutscenes.Tokens {
     [UsedImplicitly]
-    public class WaitForSecondsToken : IToken {
+    public class WaitForSecondsToken : Token {
         public float Duration;
         public bool Realtime;
 
-        public IEnumerator Execute(CutscenePlayer player) {
+        public override IEnumerator Execute(CutscenePlayer player) {
             if (Realtime) {
                 yield return new WaitForSecondsRealtime(Duration);
             } else {
